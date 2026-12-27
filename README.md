@@ -21,7 +21,7 @@ flowchart LR
 ## 실행하려면
 Java 8, Maven, 서블릿 컨테이너가 필요합니다. 프로젝트는 `Webponent/` 폴더에 있고, 전자정부프레임워크 개발환경(eGovFrameDev 3.8.0)에서 만들었습니다.
 
-MySQL도 필요합니다. `excel` 테이블(`file_index`, `file_name`, `file_path`)에 `.xls` 파일의 경로를 넣고, 접속 정보는 `jdbc.properties`에서 바꿉니다. 테이블을 만드는 SQL은 저장소에 없습니다.
+MySQL도 필요합니다. `excel` 테이블(`file_index`, `file_name`, `file_path`)에 `.xls` 파일의 경로를 넣고, 접속 주소와 사용자는 `jdbc.properties`에서 바꿉니다. DB 비밀번호는 파일에 적지 않고 환경 변수 `DB_PASSWORD`로 넣습니다. 서블릿 컨테이너(또는 이클립스)를 켜기 전에 설정해야 하고, 없으면 앱이 시작되지 않습니다. 테이블을 만드는 SQL은 저장소에 없습니다.
 
 ## 라이선스
 이 저장소는 [Apache-2.0](LICENSE)입니다. 함께 쓴 것은 각자의 라이선스를 따릅니다.
